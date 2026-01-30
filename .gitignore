@@ -1,1 +1,5 @@
 *.pickle
+__pycache__
+.vscode
+*.json
+test_imgs
